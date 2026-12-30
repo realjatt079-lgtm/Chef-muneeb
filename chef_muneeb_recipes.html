@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Chef Muneeb Recipes — discover bakery, pastry and dessert recipes.">
+<meta name="theme-color" content="#090909">
+<title>Chef Muneeb Recipes | Bakery & Desserts</title>
+<style>
+:root{--bg:#090909;--panel:#141414;--gold:#d6ad57;--gold2:#f2d58b;--muted:#b8b2a5;--white:#fffaf0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:rgba(9,9,9,.94);backdrop-filter:blur(12px);border-bottom:1px solid #2a2418}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-size:19px;letter-spacing:2px;font-weight:bold}.brand span{color:var(--gold)}
+nav{display:flex;gap:24px;font:13px Arial,sans-serif;color:#ddd}nav a:hover{color:var(--gold)}
+.hero{min-height:570px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:42px;padding:70px 0}
+.eyebrow{font:12px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(44px,7vw,76px);line-height:1.04;margin:18px 0}h1 em{font-style:normal;color:var(--gold)}
+.lead{font:16px/1.8 Arial,sans-serif;color:var(--muted);max-width:510px}
+.btn{display:inline-block;margin-top:22px;padding:13px 22px;background:var(--gold);color:#111;font: bold 12px Arial,sans-serif;letter-spacing:1.3px;text-transform:uppercase;border:1px solid var(--gold)}
+.btn:hover{background:var(--gold2)}
+.hero-art{min-height:400px;border:1px solid #5c4824;position:relative;overflow:hidden;background:linear-gradient(145deg,#2a2115,#0d0d0d 60%);display:grid;place-items:center}
+.hero-art:before{content:"";position:absolute;width:290px;height:290px;border:1px solid #b38a3e;border-radius:50%;box-shadow:0 0 0 18px #d6ad5710,0 0 0 38px #d6ad5708}
+.hero-art .plate{font-size:140px;filter:drop-shadow(0 18px 22px #000);z-index:1}
+.hero-art .stamp{position:absolute;bottom:22px;right:22px;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:3px}
+section{padding:76px 0;border-top:1px solid #211d16}
+.section-head{text-align:center;margin-bottom:34px}.section-head h2{font-size:36px;margin:8px 0}.section-head p{font:14px Arial,sans-serif;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--panel);border:1px solid #2b261d;overflow:hidden}
+.card-visual{height:190px;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#45331b,#1b1711 65%,#111);font-size:76px}
+.card-body{padding:20px}.tag{font:10px Arial,sans-serif;color:var(--gold);letter-spacing:2px;text-transform:uppercase}
+.card h3{font-size:22px;margin:8px 0}.card p{font:13px/1.7 Arial,sans-serif;color:var(--muted);margin:0}
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.about-mark{height:300px;border:1px solid #5c4824;display:grid;place-items:center;background:linear-gradient(145deg,#211a10,#101010);font-size:100px}
+.about h2{font-size:38px;margin:10px 0}.about p{font:15px/1.9 Arial,sans-serif;color:var(--muted)}
+.categories{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.pill{border:1px solid #6c542a;color:var(--gold2);padding:11px 18px;font:12px Arial,sans-serif;letter-spacing:1px}
+.contact{text-align:center;background:linear-gradient(180deg,#090909,#17120a)}
+.contact p{font:14px Arial,sans-serif;color:var(--muted)}
+footer{padding:24px 0;border-top:1px solid #2a2418;color:#8f887a;font:11px Arial,sans-serif;letter-spacing:1px}
+footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:760px){.nav{height:auto;min-height:70px;align-items:flex-start;padding:18px 0;flex-direction:column}nav{gap:14px;flex-wrap:wrap}.hero{grid-template-columns:1fr;padding:54px 0}.hero-art{min-height:280px}.cards{grid-template-columns:1fr}.about{grid-template-columns:1fr}.about-mark{height:220px}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">CHEF <span>MUNEEB</span> RECIPES</a>
+  <nav><a href="#home">HOME</a><a href="#recipes">RECIPES</a><a href="#about">ABOUT</a><a href="#categories">CATEGORIES</a><a href="#contact">CONTACT</a></nav>
+</div></header>
+<main>
+<div class="wrap hero" id="home">
+  <div>
+    <div class="eyebrow">The art of baking & desserts</div>
+    <h1>Made with passion.<br><em>Served with love.</em></h1>
+    <p class="lead">Welcome to Chef Muneeb Recipes — a place for delicious bakery creations, tempting desserts and recipes worth sharing.</p>
+    <a class="btn" href="#recipes">Explore recipes</a>
+  </div>
+  <div class="hero-art" aria-label="Decorative chef and dessert illustration"><div class="plate">♨</div><div class="stamp">BAKE • CREATE • INSPIRE</div></div>
+</div>
+<section id="recipes"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">From the kitchen</div><h2>Featured Recipes</h2><p>Start with a little inspiration and make something special.</p></div>
+  <div class="cards">
+    <article class="card"><div class="card-visual">🎂</div><div class="card-body"><div class="tag">Cakes</div><h3>Classic Chocolate Cake</h3><p>A soft, rich chocolate cake for celebrations and sweet cravings.</p></div></article>
+    <article class="card"><div class="card-visual">🍪</div><div class="card-body"><div class="tag">Cookies</div><h3>Butter Cookies</h3><p>Delicate, crisp-edged cookies with a buttery flavour.</p></div></article>
+    <article class="card"><div class="card-visual">🍫</div><div class="card-body"><div class="tag">Desserts</div><h3>Fudgy Brownies</h3><p>Deep chocolate flavour with a rich, soft centre.</p></div></article>
+  </div>
+</div></section>
+<section id="about"><div class="wrap about">
+  <div class="about-mark">♙</div>
+  <div><div class="eyebrow">Meet the chef</div><h2>Chef Muneeb</h2><p>Welcome to my recipe corner. I love the craft of bakery and pastry — from biscuits and cakes to brownies, tarts and desserts. This website is a space to share kitchen inspiration and make baking feel enjoyable at home.</p><p>Put on your apron, gather your ingredients and let’s create something delicious.</p></div>
+</div></section>
+<section id="categories"><div class="wrap">
+  <div class="section-head"><div class="eyebrow">Find your favourite</div><h2>Recipe Categories</h2><p>Explore something delicious for every mood.</p></div>
+  <div class="categories"><span class="pill">CAKES & PASTRIES</span><span class="pill">BISCUITS & COOKIES</span><span class="pill">BROWNIES</span><span class="pill">TARTS</span><span class="pill">DESSERTS</span><span class="pill">DRY CAKES</span></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Stay connected</div><h2>Let’s make something delicious.</h2><p>More recipes and baking inspiration coming soon.</p><a class="btn" href="#home">Back to top</a></div></section>
+</main>
+<footer><div class="wrap"><span>© 2026 CHEF MUNEEB RECIPES</span><span>BAKE • CREATE • INSPIRE</span></div></footer>
+</body></html>
