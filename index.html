@@ -232,55 +232,46 @@ style="width:220px;max-width:100%;height:auto;border-radius:15px;display:block;m
 .recipe-card li {
   margin: 10px 0;
 }
+
 .chef, .footer {
-  text-align: center;
-  font-weight: bold;
-}
-.footer {
-  color: #b35a1b;
-  margin-top: 25px;
-}
-.cake-card {
-    background: white !important;
-    color: #222 !important;
-    padding: 25px;
-    border-radius: 20px;
     text-align: center;
-}
-
-.cake-card h2,
-.cake-card h3,
-.cake-card p,
-.cake-card label,
-.cake-card span {
-    color: #222 !important;
-}
-
-.cake-card .price {
-    color: #a52a2a !important;
-    font-size: 28px;
     font-weight: bold;
 }
 
+.footer {
+    color: #b35a1b;
+    margin-top: 25px;
+}
 </style>
 
+<section style="padding:30px 15px;text-align:center;background:#080808;">
+<h2 style="color:white;">Our Bakery Shop 🎂</h2>
 
-<footer><div class="wrap"><span>© 2026 CHEF MUNEEB RECIPES</span><span>BAKE • CREATE • INSPIRE</span></div></footer>
-  
-<section id="shop" style="padding:30px;text-align:center;">
-  <h2>Our Bakery Shop</h2>
+<div style="background:white;color:#222;padding:25px;border-radius:18px;max-width:450px;margin:auto;">
 
-  <div class="cake-card" style="border:1px solid #ddd;padding:...
-    <h3>Almond Cookies</h3>
-    <p>Fresh & Delicious Almond Cookies</p>
-    <p>500 Gram - ₹350</p>
+<h2 style="color:#222;">Chocolate Cream Cake 🍫</h2>
 
-    <a href="https://wa.me/919149457850?text=I%20want%20to%20order%20Almond%20Cookies">
-      <button style="background:#25D366;color:white;padding:12px 20px;border:0;border-radius:8px;">
-        Order on WhatsApp
-      </button>
-    </a>
-  </div>
+<p style="color:#555;">Fresh & Delicious Cake</p>
+
+<h2 style="color:#a52a2a;">₹500 / Pound</h2>
+
+<p style="color:#222;">Select Quantity:</p>
+
+<input id="cakeQty" type="number" min="1" value="1"
+style="padding:12px;width:100px;"
+oninput="document.getElementById('cakeTotal').innerText='Total: ₹'+(Math.max(1,Number(this.value)||1)*500)">
+
+<h3 id="cakeTotal" style="color:#a52a2a;">Total: ₹500</h3>
+
+<button onclick="let q=Math.max(1,Number(document.getElementById('cakeQty').value)||1);window.open('https://wa.me/919149457850?text='+encodeURIComponent('Hello Chef Muneeb! Chocolate Cream Cake, '+q+' Pound, Total Rs '+q*500),'_blank')"
+style="background:#8b4513;color:white;padding:15px 30px;border:0;border-radius:10px;">
+Order Now
+</button>
+
+</div>
+</section>
+
+
 </section>
 
 /</script>
