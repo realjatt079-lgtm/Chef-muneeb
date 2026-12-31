@@ -309,6 +309,31 @@ Order Now
   </div>
 </section>
 
+<!-- CUSTOMER DETAILS FORM -->
+<section style="background:#fff8f0;padding:30px 15px;text-align:center;">
+  <h2 style="color:#8b4513;">Customer Details 📝</h2>
+  <p>Please fill your details to place your order.</p>
+
+  <div style="max-width:400px;margin:auto;background:white;padding:20px;border-radius:15px;">
+
+    <input id="customerName" type="text"
+    placeholder="Your Full Name" required
+    style="width:90%;padding:12px;margin:8px;">
+
+    <input id="customerPhone" type="tel"
+    placeholder="Your Mobile Number" required
+    style="width:90%;padding:12px;margin:8px;">
+
+    <textarea id="customerAddress"
+    placeholder="Your Complete Delivery Address"
+    required style="width:90%;padding:12px;margin:8px;height:90px;"></textarea>
+
+    <p style="color:#8b4513;font-weight:bold;">
+      Fill details and click Order Now on your product.
+    </p>
+  </div>
+</section>
+
 <script>
 function placeBakeryOrder(name,price,id) {
   let qty = Number(document.getElementById(id).value);
