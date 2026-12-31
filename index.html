@@ -323,7 +323,7 @@ Order Now
     <input id="customerPhone" type="tel"
     placeholder="Your Mobile Number" required
     style="width:90%;padding:12px;margin:8px;">
-let phone ="919149457850";
+
     <textarea id="customerAddress"
     placeholder="Your Complete Delivery Address"
     required style="width:90%;padding:12px;margin:8px;height:90px;"></textarea>
@@ -335,26 +335,52 @@ let phone ="919149457850";
 </section>
 
 <script>
-function placeBakeryOrder(name,price,id) {
+  
+function placeBakeryOrder(name, price, id) {
   let qty = Number(document.getElementById(id).value);
 
+  let customer = document.getElementById("customerName").value.trim();
+  let mobile = document.getElementById("customerPhone").value.trim();
+  let address = document.getElementById("customerAddress").value.trim();
+
+  if (!customer || !mobile || !address) {
+    alert("Please fill all customer details!");
+    return;
+  }
+
+  if (!/^[0-9]{10}$/.test(mobile)) {
+    alert("Enter valid 10 digit mobile number!");
+    return;
+  }
+
   if (!Number.isInteger(qty) || qty < 1) {
-    alert("Enter valid quantity");
+    alert("Enter valid quantity!");
     return;
   }
 
   let total = price * qty;
-  let message = "Hello Bakery Shop! I want to order:\n" +
-    name + "\nQuantity: " + qty +
-    "\nTotal: ₹" + total;
 
-let phone = "919149457850";
-  window.open("https://wa.me/" + phone +
-    "?text=" + encodeURIComponent(message), "_blank");
+  let message =
+    "NEW BAKERY ORDER 🎂\n\n" +
+    "Customer Name: " + customer + "\n" +
+    "Mobile: " + mobile + "\n" +
+    "Address: " + address + "\n\n" +
+    "Product: " + name + "\n" +
+    "Quantity: " + qty + "\n" +
+    "Total: Rs. " + total;
+
+  let phone = "919149457850";
+
+  window.open(
+    "https://wa.me/" + phone +
+    "?text=" + encodeURIComponent(message),
+    "_blank"
+  );
 }
+
 </script>
 
 
-/</script>
+
 
 </body></html>
