@@ -274,23 +274,62 @@ Order Now
 
 </section>
 
-<!-- Almond Cookies -->
-<h3>₹350 / 500g Pack</h3>
-<button onclick="orderProduct('Almond Cookies 500g',350,'cookiesQty')">
-Order Now
-</button>
+<section id="new-products" style="background:#fff8f0;color:#333;padding:30px 15px;text-align:center;">
+  <h2 style="color:#8b4513;">Our Bakery Products</h2>
 
-<!-- Cup Cakes -->
-<h3>₹100 / Piece</h3>
-<button onclick="orderProduct('Cup Cakes',100,'cupcakeQty')">
-Order Now
-</button>
+  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:20px;">
 
-<!-- Pastries -->
-<h3>₹120 / Piece</h3>
-<button onclick="orderProduct('Pastries',120,'pastryQty')">
-Order Now
-</button>
+    <div style="background:white;width:260px;padding:15px;border-radius:15px;box-shadow:0 3px 10px #ccc;">
+      <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500" style="width:100%;height:180px;object-fit:cover;border-radius:10px;">
+      <h3>Almond Cookies</h3>
+      <p>Fresh & Crispy Cookies</p>
+      <h3>₹350 / 500g Pack</h3>
+      <input id="cookiesQty" type="number" min="1" value="1" style="width:70px;padding:10px;">
+      <button onclick="placeBakeryOrder('Almond Cookies 500g',350,'cookiesQty')" style="display:block;margin:15px auto;background:#8b4513;color:white;padding:12px 25px;border:0;border-radius:8px;">Order Now</button>
+    </div>
+
+    <div style="background:white;width:260px;padding:15px;border-radius:15px;box-shadow:0 3px 10px #ccc;">
+      <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500" style="width:100%;height:180px;object-fit:cover;border-radius:10px;">
+      <h3>Pastries</h3>
+      <p>Fresh & Delicious Pastries</p>
+      <h3>₹120 / Piece</h3>
+      <input id="pastryQty" type="number" min="1" value="1" style="width:70px;padding:10px;">
+      <button onclick="placeBakeryOrder('Pastries',120,'pastryQty')" style="display:block;margin:15px auto;background:#8b4513;color:white;padding:12px 25px;border:0;border-radius:8px;">Order Now</button>
+    </div>
+
+    <div style="background:white;width:260px;padding:15px;border-radius:15px;box-shadow:0 3px 10px #ccc;">
+      <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=500" style="width:100%;height:180px;object-fit:cover;border-radius:10px;">
+      <h3>Cup Cakes</h3>
+      <p>Soft & Creamy Cup Cakes</p>
+      <h3>₹100 / Piece</h3>
+      <input id="cupcakeQty" type="number" min="1" value="1" style="width:70px;padding:10px;">
+      <button onclick="placeBakeryOrder('Cup Cakes',100,'cupcakeQty')" style="display:block;margin:15px auto;background:#8b4513;color:white;padding:12px 25px;border:0;border-radius:8px;">Order Now</button>
+    </div>
+
+  </div>
+</section>
+
+<script>
+function placeBakeryOrder(name,price,id) {
+  let qty = Number(document.getElementById(id).value);
+
+  if (!Number.isInteger(qty) || qty < 1) {
+    alert("Enter valid quantity");
+    return;
+  }
+
+  let total = price * qty;
+  let message = "Hello Bakery Shop! I want to order:\n" +
+    name + "\nQuantity: " + qty +
+    "\nTotal: ₹" + total;
+
+  let phone = "91YOURNUMBER";
+
+  window.open("https://wa.me/" + phone +
+    "?text=" + encodeURIComponent(message), "_blank");
+}
+</script>
+
 
 /</script>
 
