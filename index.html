@@ -3,384 +3,175 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Chef Muneeb Recipes — discover bakery, pastry and dessert recipes.">
+<meta name="description" content="Chef Muneeb Recipes — bakery recipes, cakes, cookies and desserts.">
 <meta name="theme-color" content="#090909">
 <title>Chef Muneeb Recipes | Bakery & Desserts</title>
 <style>
-:root{--bg:#090909;--panel:#141414;--gold:#d6ad57;--gold2:#f2d58b;--muted:#b8b2a5;--white:#fffaf0}
+:root{--bg:#090909;--panel:#151515;--gold:#d6ad57;--gold2:#f2d58b;--muted:#b8b2a5;--white:#fffaf0;--line:#332a1b}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Georgia,'Times New Roman',serif;line-height:1.6}
-a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-header{position:sticky;top:0;z-index:5;background:rgba(9,9,9,.94);backdrop-filter:blur(12px);border-bottom:1px solid #2a2418}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.brand{font-size:19px;letter-spacing:2px;font-weight:bold}.brand span{color:var(--gold)}
-nav{display:flex;gap:24px;font:13px Arial,sans-serif;color:#ddd}nav a:hover{color:var(--gold)}
-.hero{min-height:570px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:42px;padding:70px 0}
-.eyebrow{font:12px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
-h1{font-size:clamp(44px,7vw,76px);line-height:1.04;margin:18px 0}h1 em{font-style:normal;color:var(--gold)}
-.lead{font:16px/1.8 Arial,sans-serif;color:var(--muted);max-width:510px}
-.btn{display:inline-block;margin-top:22px;padding:13px 22px;background:var(--gold);color:#111;font: bold 12px Arial,sans-serif;letter-spacing:1.3px;text-transform:uppercase;border:1px solid var(--gold)}
-.btn:hover{background:var(--gold2)}
-.hero-art{min-height:400px;border:1px solid #5c4824;position:relative;overflow:hidden;background:linear-gradient(145deg,#2a2115,#0d0d0d 60%);display:grid;place-items:center}
-.hero-art:before{content:"";position:absolute;width:290px;height:290px;border:1px solid #b38a3e;border-radius:50%;box-shadow:0 0 0 18px #d6ad5710,0 0 0 38px #d6ad5708}
-.hero-art .plate{font-size:140px;filter:drop-shadow(0 18px 22px #000);z-index:1}
-.hero-art .stamp{position:absolute;bottom:22px;right:22px;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:3px}
-section{padding:76px 0;border-top:1px solid #211d16}
-.section-head{text-align:center;margin-bottom:34px}.section-head h2{font-size:36px;margin:8px 0}.section-head p{font:14px Arial,sans-serif;color:var(--muted)}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
-.card{background:var(--panel);border:1px solid #2b261d;overflow:hidden}
-.card-visual{height:190px;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#45331b,#1b1711 65%,#111);font-size:76px}
-.card-body{padding:20px}.tag{font:10px Arial,sans-serif;color:var(--gold);letter-spacing:2px;text-transform:uppercase}
-.card h3{font-size:22px;margin:8px 0}.card p{font:13px/1.7 Arial,sans-serif;color:var(--muted);margin:0}
-.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
-.about-mark{height:300px;border:1px solid #5c4824;display:grid;place-items:center;background:linear-gradient(145deg,#211a10,#101010);font-size:100px}
-.about h2{font-size:38px;margin:10px 0}.about p{font:15px/1.9 Arial,sans-serif;color:var(--muted)}
-.categories{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.pill{border:1px solid #6c542a;color:var(--gold2);padding:11px 18px;font:12px Arial,sans-serif;letter-spacing:1px}
-.contact{text-align:center;background:linear-gradient(180deg,#090909,#17120a)}
-.contact p{font:14px Arial,sans-serif;color:var(--muted)}
-footer{padding:24px 0;border-top:1px solid #2a2418;color:#8f887a;font:11px Arial,sans-serif;letter-spacing:1px}
-footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:760px){.nav{height:auto;min-height:70px;align-items:flex-start;padding:18px 0;flex-direction:column}nav{gap:14px;flex-wrap:wrap}.hero{grid-template-columns:1fr;padding:54px 0}.hero-art{min-height:280px}.cards{grid-template-columns:1fr}.about{grid-template-columns:1fr}.about-mark{height:220px}section{padding:58px 0}}
+a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(9,9,9,.96);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 0}.brand{font-size:19px;letter-spacing:2px;font-weight:bold}.brand span,.gold{color:var(--gold)}
+nav{display:flex;gap:17px;flex-wrap:wrap;font:12px Arial,sans-serif;color:#ddd}nav a:hover{color:var(--gold)}
+.hero{min-height:440px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:42px;padding:58px 0}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(42px,7vw,72px);line-height:1.05;margin:16px 0}h1 em{font-style:normal;color:var(--gold)}
+.lead{font:16px/1.8 Arial,sans-serif;color:var(--muted);max-width:520px}
+.btn,.button{display:inline-block;padding:12px 19px;background:var(--gold);color:#111;border:1px solid var(--gold);border-radius:5px;font:bold 12px Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;cursor:pointer}.btn:hover,.button:hover{background:var(--gold2)}
+.btn.secondary,.button.secondary{background:transparent;color:var(--gold)}
+.hero-art{min-height:330px;border:1px solid #5c4824;position:relative;overflow:hidden;background:linear-gradient(145deg,#2a2115,#0d0d0d 60%);display:grid;place-items:center}
+.hero-art .plate{font-size:125px;filter:drop-shadow(0 18px 22px #000)}.hero-art .stamp{position:absolute;bottom:18px;right:20px;color:var(--gold);font:11px Arial,sans-serif;letter-spacing:3px}
+section{padding:65px 0;border-top:1px solid #211d16}.section-head{text-align:center;margin-bottom:30px}.section-head h2{font-size:34px;margin:8px 0}.section-head p{font:14px Arial,sans-serif;color:var(--muted)}
+.cards,.product-grid,.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card,.product,.review-card{background:var(--panel);border:1px solid #332a1b;overflow:hidden;border-radius:10px}
+.card-visual{height:185px;display:grid;place-items:center;background:#211a10;font-size:70px}.card-visual img,.product img,.gallery-grid img{width:100%;height:190px;object-fit:cover;display:block}
+.card-body,.product-body{padding:18px}.tag{font:10px Arial,sans-serif;color:var(--gold);letter-spacing:2px;text-transform:uppercase}
+.card h3,.product h3{font-size:21px;margin:7px 0}.card p,.product p{font:13px/1.7 Arial,sans-serif;color:var(--muted);margin:0 0 12px}
+.recipe-box{background:#141414;border:1px solid var(--gold);border-radius:12px;padding:26px;margin:22px 0}.recipe-box h2,.recipe-box h3{color:var(--gold)}.recipe-box li{margin:5px 0}
+.about{display:grid;grid-template-columns:.7fr 1.3fr;gap:35px;align-items:center}.about img{width:100%;max-width:260px;border-radius:12px;border:1px solid var(--gold)}
+.categories{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.pill{border:1px solid #6c542a;color:var(--gold2);padding:9px 15px;font:12px Arial,sans-serif}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:20px 0}.field{background:#fffaf0;color:#211;border:1px solid #8e7440;border-radius:6px;padding:11px;max-width:100%}
+.product .price{color:#e5c477;font-weight:bold;font-size:18px}.qty{width:68px;padding:8px;border-radius:5px;border:1px solid #aaa}
+.cart-panel,.form-panel,.admin-panel{background:#151515;border:1px solid #6c542a;border-radius:12px;padding:22px;max-width:760px;margin:25px auto}
+.cart-row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #3a3020;font:14px Arial,sans-serif}
+.cart-total{font-size:22px;color:var(--gold);text-align:right;margin:15px 0}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form-grid input,.form-grid textarea,.form-grid select,.wide-field{width:100%;padding:12px;border-radius:6px;border:1px solid #a58a55;background:#fffaf0;color:#211}.form-grid textarea{min-height:90px}.full{grid-column:1/-1}
+.gallery-grid img{border-radius:9px;border:1px solid #6c542a}
+.review-card{padding:17px}.review-card p{font:13px/1.6 Arial,sans-serif;color:var(--muted)}.stars{color:var(--gold);letter-spacing:2px}
+.contact{text-align:center;background:linear-gradient(180deg,#090909,#17120a)}.contact p{font:14px Arial,sans-serif;color:var(--muted)}
+footer{padding:24px 0;border-top:1px solid var(--line);color:#8f887a;font:11px Arial,sans-serif;letter-spacing:1px}footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.hidden{display:none!important}.small-note{font:12px/1.6 Arial,sans-serif;color:#b8b2a5}.admin-actions{display:flex;gap:10px;flex-wrap:wrap}
+@media(max-width:760px){.nav{align-items:flex-start;flex-direction:column}nav{gap:12px}.hero{grid-template-columns:1fr;padding:45px 0}.hero-art{min-height:240px}.cards,.product-grid,.gallery-grid{grid-template-columns:1fr}.about{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.full{grid-column:auto}section{padding:48px 0}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
-  <a class="brand" href="#home">CHEF <span>MUNEEB</span> RECIPES</a>
-  <nav><a href="#home">HOME</a><a href="#recipes">RECIPES</a><a href="#about">ABOUT</a><a href="#categories">CATEGORIES</a><a href="#contact">CONTACT</a></nav>
+<a class="brand" href="#home">CHEF <span>MUNEEB</span> RECIPES</a>
+<nav><a href="#home">HOME</a><a href="#recipes">RECIPES</a><a href="#shop">SHOP</a><a href="#gallery">GALLERY</a><a href="#reviews">REVIEWS</a><a href="#about">ABOUT</a><a href="#contact">CONTACT</a><a href="#admin">ADMIN</a></nav>
 </div></header>
+
 <main>
 <div class="wrap hero" id="home">
-  <div>
-    <div class="eyebrow">The art of baking & desserts</div>
-    <h1>Made with passion.<br><em>Served with love.</em></h1>
-    <p class="lead">Welcome to Chef Muneeb Recipes — a place for delicious bakery creations, tempting desserts and recipes worth sharing.</p>
-    <a class="btn" href="#recipes">Explore recipes</a>
-  </div>
-  <div class="hero-art" aria-label="Decorative chef and dessert illustration"><div class="plate">♨</div><div class="stamp">BAKE • CREATE • INSPIRE</div></div>
+<div><div class="eyebrow">The art of baking & desserts</div><h1>Made with passion.<br><em>Served with love.</em></h1>
+<p class="lead">Welcome to Chef Muneeb Recipes — a place for delicious bakery creations, tempting desserts and recipes worth sharing.</p>
+<a class="btn" href="#recipes">Explore recipes</a> <a class="btn secondary" href="#shop">Order bakery items</a></div>
+<div class="hero-art" aria-label="Bakery illustration"><div class="plate">♨️</div><div class="stamp">BAKE • CREATE • INSPIRE</div></div>
 </div>
+
 <section id="recipes"><div class="wrap">
-  <div class="section-head"><div class="eyebrow">From the kitchen</div><h2>Featured Recipes</h2><p>Start with a little inspiration and make something special.</p></div>
-  <div class="cards">
-    <article class="card"><div class="card-visual">🎂</div><div class="card-body"><div class="tag">Cakes</div><h3>Classic Chocolate Cake</h3><p>A soft, rich chocolate cake for celebrations and sweet cravings.</p></div></article>
-    <article class="card"><div class="card-visual">🍪</div><div class="card-body"><div class="tag">Cookies</div><h3>Butter Cookies</h3><p>Delicate, crisp-edged cookies with a buttery flavour.</p></div></article>
-    <article class="card"><div class="card-visual">🍫</div><div class="card-body"><div class="tag">Desserts</div><h3>Fudgy Brownies</h3><p>Deep chocolate flavour with a rich, soft centre.</p></div></article>
-  </div>
+<div class="section-head"><div class="eyebrow">From the kitchen</div><h2>Recipes by Chef Muneeb</h2><p>Search your favourite bakery recipes.</p></div>
+<div class="toolbar"><input id="recipeSearch" class="field" type="search" placeholder="Search brownie, cookies, cake..."><select id="recipeCategory" class="field"><option value="">All categories</option><option>Brownies</option><option>Cookies</option><option>Cakes</option></select></div>
+<div class="cards" id="recipeCards">
+<article class="card recipe-item" data-name="signature brownie cake brownie" data-category="Brownies"><div class="card-visual">🍫</div><div class="card-body"><div class="tag">Chef Muneeb's Special</div><h3>Signature Brownie Cake</h3><p>Rich bakery-style brownie recipe.</p><a class="button secondary" href="#brownie-recipe">View recipe</a></div></article>
+<article class="card recipe-item" data-name="assorted cookies biscuits" data-category="Cookies"><div class="card-visual">🍪</div><div class="card-body"><div class="tag">Chef Muneeb's Special</div><h3>Assorted Cookies</h3><p>A delicious mix of bakery-style cookies.</p><a class="button secondary" href="#assorted-cookies">View recipe</a></div></article>
+<article class="card recipe-item" data-name="peanut butter cookies" data-category="Cookies"><div class="card-visual">🥜</div><div class="card-body"><div class="tag">Special Recipe</div><h3>Peanut Butter Cookies</h3><p>Crispy outside and soft after baking.</p><a class="button secondary" href="#peanut-cookies">View recipe</a></div></article>
+</div>
+<p id="noRecipes" class="small-note hidden" style="text-align:center">No matching recipes found.</p>
+
+<div class="recipe-box" id="brownie-recipe"><p class="gold">CHEF MUNEEB'S SPECIAL</p><h2>Signature Brownie Cake</h2><p>Original Recipe by Chef Muneeb ❤️</p><h3>Ingredients</h3>
+<ul><li>Eggs – 44</li><li>Sugar – 800 g</li><li>Butter – 1 kg</li><li>Chocolate – 2 kg</li><li>Maida – 900 g</li><li>Baking Powder – 40 g</li><li>Cocoa Powder – 50 g</li><li>Walnuts – 500 g</li></ul>
+<h3>Baking Details</h3><p>Temperature: 170°C</p><p>Baking Time: 30 Minutes</p><p class="gold">Made with love by Chef Muneeb ❤️</p></div>
+
+<div class="recipe-box" id="assorted-cookies"><p class="gold">CHEF MUNEEB'S SPECIAL</p><h2>Assorted Cookies</h2><p>Delicious bakery-style assorted cookies by Chef Muneeb.</p><h3>Ingredients</h3>
+<ul><li>Amul Butter – 1 kg</li><li>Nut Delight – 500 g</li><li>Biscuit Ghee – 800 g</li><li>Milk Powder – 500 g</li><li>Coconut Powder – 500 g</li><li>Custard Powder – 400 g</li><li>Eggs – 20</li><li>Maida – 3300 g</li><li>Baking Powder – 60 g</li><li>Baking Soda – 60 g</li></ul>
+<h3>Baking Details</h3><p>Temperature: 150°C</p><p>Baking Time: 20 Minutes</p><p class="gold">Made with love by Chef Muneeb ❤️</p></div>
+
+<div class="recipe-box" id="peanut-cookies"><h2>🥜 Peanut Butter Cookies 🍪</h2><p>👨‍🍳 Special Recipe by Chef Muneeb</p><h3>Ingredients</h3>
+<ul><li>Amul Butter – 1 kg</li><li>Biscuit Ghee – 1 kg</li><li>Breakfast Sugar – 1 kg</li><li>Normal Sugar – 1 kg</li><li>Peanut Butter – 2 kg</li><li>Maida – 3 kg</li><li>Baking Powder – 20 g</li></ul>
+<h3>Method</h3><ol><li>Mix butter and biscuit ghee until creamy.</li><li>Add both sugars and mix well.</li><li>Add peanut butter and mix properly.</li><li>Sieve maida and baking powder.</li><li>Mix dry ingredients into the butter mixture.</li><li>Rest the dough for 20–30 minutes.</li><li>Make 30–40 g cookie balls.</li><li>Press gently with a fork.</li><li>Bake at 160–170°C for 12–16 minutes.</li><li>Cool completely before serving.</li></ol>
+<h3>Chef's Tip 👨‍🍳</h3><p>Cookies will become firmer after cooling. Don't overbake them!</p><p class="gold">❤️ Made with Love by Chef Muneeb</p></div>
 </div></section>
+
+<section id="shop"><div class="wrap"><div class="section-head"><div class="eyebrow">Fresh from our bakery</div><h2>Our Bakery Shop 🎂</h2><p>Add products to your cart and send your order on WhatsApp.</p></div>
+<div class="product-grid" id="productGrid"></div>
+<div class="cart-panel"><h2 class="gold">🛒 Your Shopping Cart</h2><div id="cartItems"><p class="small-note">Your cart is empty.</p></div><div class="cart-total" id="cartTotal">Total: ₹0</div><button class="button" onclick="checkoutWhatsApp()">Order Cart on WhatsApp</button> <button class="button secondary" onclick="clearCart()">Clear Cart</button></div>
+<div class="form-panel"><h3 class="gold">Customer Details 📝</h3><p class="small-note">Fill these details before sending your order.</p><div class="form-grid">
+<input id="customerName" placeholder="Your full name"><input id="customerPhone" type="tel" placeholder="Your 10-digit mobile number">
+<textarea id="customerAddress" class="full" placeholder="Complete delivery address"></textarea>
+</div></div>
+</div></section>
+
+<section id="gallery"><div class="wrap"><div class="section-head"><div class="eyebrow">A little inspiration</div><h2>Bakery Photo Gallery</h2><p>Product photos and baking inspiration.</p></div>
+<div class="gallery-grid">
+<img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=800" alt="Chocolate brownies">
+<img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=800" alt="Fresh cookies">
+<img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800" alt="Chocolate cake">
+<img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800" alt="Bakery pastries">
+<img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=800" alt="Cupcakes">
+<img src="https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=800" alt="Cookies on a tray">
+</div></div></section>
+
+<section id="reviews"><div class="wrap"><div class="section-head"><div class="eyebrow">Your feedback matters</div><h2>Customer Reviews ⭐</h2><p>Leave a rating and a short review.</p></div>
+<div class="form-panel"><div class="form-grid"><input id="reviewName" placeholder="Your name"><select id="reviewRating"><option value="5">★★★★★ - Excellent</option><option value="4">★★★★ - Very good</option><option value="3">★★★ - Good</option><option value="2">★★ - Fair</option><option value="1">★ - Poor</option></select><textarea id="reviewText" class="full" placeholder="Write your review"></textarea></div><button class="button" style="margin-top:12px" onclick="addReview()">Submit Review</button><p class="small-note">Demo note: reviews are saved only in this browser until a shared database is connected.</p></div>
+<div class="cards" id="reviewList"></div></div></section>
+
 <section id="about"><div class="wrap about">
-  <div class="about-mark">♙</div>
-  <div><div class="eyebrow">Meet the chef</div><h2>Chef Muneeb</h2><p>Welcome to my recipe corner. I love the craft of bakery and pastry — from biscuits and cakes to brownies, tarts and desserts. This website is a space to share kitchen inspiration and make baking feel enjoyable at home.</p><p>Put on your apron, gather your ingredients and let’s create something delicious.</p></div>
-
-<img src="20261024_152548.jpg"
-alt="Chef Muneeb"
-style="width:220px;max-width:100%;height:auto;border-radius:15px;display:block;margin:20px auto;">
-<h2>Chef Muneeb</h2>
-<p>Founder of Muneeb Recipes</p>
-
+<img src="20261024_152548.jpg" alt="Chef Muneeb">
+<div><div class="eyebrow">Meet the chef</div><h2>Chef Muneeb</h2><p>Welcome to my recipe corner. I love the craft of bakery and pastry — from biscuits and cakes to brownies, tarts and desserts. This website is a space to share kitchen inspiration and make baking enjoyable at home.</p><p><strong class="gold">Founder of Muneeb Recipes</strong></p></div>
 </div></section>
-<section id="categories"><div class="wrap">
-  <div class="section-head"><div class="eyebrow">Find your favourite</div><h2>Recipe Categories</h2><p>Explore something delicious for every mood.</p></div>
-  <div class="categories"><span class="pill">CAKES & PASTRIES</span><span class="pill">BISCUITS & COOKIES</span><span class="pill">BROWNIES</span><span class="pill">TARTS</span><span class="pill">DESSERTS</span><span class="pill">DRY CAKES</span></div>
+
+<section id="categories"><div class="wrap"><div class="section-head"><div class="eyebrow">Find your favourite</div><h2>Recipe Categories</h2><p>Explore something delicious for every mood.</p></div>
+<div class="categories"><span class="pill">CAKES & PASTRIES</span><span class="pill">BISCUITS & COOKIES</span><span class="pill">BROWNIES</span><span class="pill">TARTS</span><span class="pill">DESSERTS</span><span class="pill">DRY CAKES</span></div></div></section>
+
+<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Stay connected</div><h2>Contact Chef Muneeb</h2><p>For recipes, baking tips, orders and collaborations.</p>
+<p>📞 Phone / WhatsApp: <a href="tel:9149457850">9149457850</a></p><p>📧 Email: <a href="mailto:realjatt079@gmail.com">realjatt079@gmail.com</a></p><p>📸 Instagram: <a href="https://instagram.com/chef_muneeb_02" target="_blank" rel="noopener">@chef_muneeb_02</a></p>
 </div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Stay connected</div><h2>Let’s make something delicious.</h2><p>More recipes and baking inspiration coming soon.</p><a class="btn" href="#home">Back to top</a></div></section>
-</main>  
-<section class="contact" id="contact">
-  <div class="wrap">
-    <h2>Contact Chef Muneeb</h2>
-    <p>For recipes, baking tips and collaborations.</p>
 
-    <p>
-      📞 Phone:
-      <a href="tel:9149457850">9149457850</a>
-    </p>
-
-    <p>
-      📧 Email:
-      <a href="mailto:realjatt079@gmail.com">
-        realjatt079@gmail.com
-      </a>
-    </p>
-
-    <p>
-      📸 Instagram:
-      <a href="https://instagram.com/chef_muneeb_02">
-        @chef_muneeb_02
-      </a>
-    </p>
-  </div>
-</section>
-
-  
-<section id="brownie-recipe" style="background:#141414;color:white;padding:40px 20px;border:1px solid #d6b45c;border-radius:12px;margin:30px 0;">
-  <div class="wrap">
-    <p style="color:#d6b45c;">CHEF MUNEEB'S SPECIAL</p>
-    <h2 style="color:#d6b45c;">Signature Brownie Cake</h2>
-    <p>Original Recipe by Chef Muneeb ❤️</p>
-
-    <h3 style="color:#d6b45c;">Ingredients</h3>
-    <ul style="line-height:2;">
-      <li>Eggs – 44</li>
-      <li>Sugar – 800 g</li>
-      <li>Butter – 1 kg</li>
-      <li>Chocolate – 2 kg</li>
-      <li>Maida – 900 g</li>
-      <li>Baking Powder – 40 g</li>
-      <li>Cocoa Powder – 50 g</li>
-      <li>Walnuts – 500 g</li>
-    </ul>
-
-    <h3 style="color:#d6b45c;">Baking Details</h3>
-    <p>Temperature: 170°C</p>
-    <p>Baking Time: 30 Minutes</p>
-
-    <p style="color:#d6b45c;">Made with love by Chef Muneeb.</p>
-  </div>
-</section>
-  
-<section id="assorted-cookies" style="background:#141414;color:white;padding:40px 20px;border:1px solid #d6b45c;border-radius:12px;margin:30px 0;">
-  <div class="wrap">
-    <p style="color:#d6b45c;">CHEF MUNEEB'S SPECIAL</p>
-    <h2 style="color:#d6b45c;">Assorted Cookies</h2>
-    <p>Delicious bakery-style assorted cookies by Chef Muneeb.</p>
-
-    <h3 style="color:#d6b45c;">Ingredients</h3>
-    <ul style="line-height:2;">
-      <li>Amul Butter – 1 kg</li>
-      <li>Nut Delight – 500 g</li>
-      <li>Biscuit Ghee – 800 g</li>
-      <li>Milk Powder – 500 g</li>
-      <li>Coconut Powder – 500 g</li>
-      <li>Custard Powder – 400 g</li>
-      <li>Eggs – 20</li>
-      <li>Maida – 3300 g</li>
-      <li>Baking Powder – 60 g</li>
-      <li>Baking Soda – 60 g</li>
-    </ul>
-
-    <h3 style="color:#d6b45c;">Baking Details</h3>
-    <p>Temperature: 150°C</p>
-    <p>Baking Time: 20 Minutes</p>
-
-    <p style="color:#d6b45c;">Made with love by Chef Muneeb ❤️</p>
-  </div>
-</section>
-  
-
-<div class="recipe-card">
-  <h2>🥜 Peanut Butter Cookies 🍪</h2>
-
-  <p class="chef">👨‍🍳 Special Recipe by Chef Muneeb</p>
-
-  <img
-    src="https://images.unsplash.com/photo-1590080877777-3c7c1c7b7b1b?w=800"
-    alt="Peanut Butter Cookies"
-    style="width:100%; border-radius:15px;"
-  >
-
-  <h3>Ingredients</h3>
-  <ul>
-    <li>Amul Butter – 1 kg</li>
-    <li>Biscuit Ghee – 1 kg</li>
-    <li>Breakfast Sugar – 1 kg</li>
-    <li>Normal Sugar – 1 kg</li>
-    <li>Peanut Butter – 2 kg</li>
-    <li>Maida – 3 kg</li>
-    <li>Baking Powder – 20 g</li>
-  </ul>
-
-  <h3>Method</h3>
-  <ol>
-    <li>Mix butter and biscuit ghee until creamy.</li>
-    <li>Add both sugars and mix well.</li>
-    <li>Add peanut butter and mix properly.</li>
-    <li>Sieve maida and baking powder.</li>
-    <li>Mix dry ingredients into the butter mixture.</li>
-    <li>Rest the dough for 20–30 minutes.</li>
-    <li>Make 30–40 g cookie balls.</li>
-    <li>Press gently with a fork.</li>
-    <li>Bake at 160–170°C for 12–16 minutes.</li>
-    <li>Cool completely before serving.</li>
-  </ol>
-
-  <h3>Chef's Tip 👨‍🍳</h3>
-  <p>
-    Cookies will become firmer after cooling.
-    Don't overbake them!
-  </p>
-
-  <p class="footer">❤️ Made with Love by Chef Muneeb</p>
-</div>
-
-<style>
-.recipe-card {
-  max-width: 700px;
-  margin: 20px auto;
-  padding: 20px;
-  background: #fff8ed;
-  color: #38251b;
-  border-radius: 18px;
-  font-family: Arial, sans-serif;
-  box-shadow: 0 4px 15px #0002;
-}
-.recipe-card h2 {
-  text-align: center;
-  color: #9b4d16;
-}
-.recipe-card h3 {
-  color: #a34c13;
-  border-bottom: 2px solid #e9c59e;
-  padding-bottom: 6px;
-}
-.recipe-card li {
-  margin: 10px 0;
-}
-
-.chef, .footer {
-    text-align: center;
-    font-weight: bold;
-}
-
-.footer {
-    color: #b35a1b;
-    margin-top: 25px;
-}
-</style>
-
-<section style="padding:30px 15px;text-align:center;background:#080808;">
-<h2 style="color:white;">Our Bakery Shop 🎂</h2>
-
-<div style="background:white;color:#222;padding:25px;border-radius:18px;max-width:450px;margin:auto;">
-
-<h2 style="color:#222;">Chocolate Cream Cake 🍫</h2>
-
-<p style="color:#555;">Fresh & Delicious Cake</p>
-
-<h2 style="color:#a52a2a;">₹500 / Pound</h2>
-
-<p style="color:#222;">Select Quantity:</p>
-
-<input id="cakeQty" type="number" min="1" value="1"
-style="padding:12px;width:100px;"
-oninput="document.getElementById('cakeTotal').innerText='Total: ₹'+(Math.max(1,Number(this.value)||1)*500)">
-
-<h3 id="cakeTotal" style="color:#a52a2a;">Total: ₹500</h3>
-
-<button onclick="let q=Math.max(1,Number(document.getElementById('cakeQty').value)||1);window.open('https://wa.me/919149457850?text='+encodeURIComponent('Hello Chef Muneeb! Chocolate Cream Cake, '+q+' Pound, Total Rs '+q*500),'_blank')"
-style="background:#8b4513;color:white;padding:15px 30px;border:0;border-radius:10px;">
-Order Now
-</button>
-
-</div>
-</section>
-
-
-</section>
-
-<section id="new-products" style="background:#fff8f0;color:#333;padding:30px 15px;text-align:center;">
-  <h2 style="color:#8b4513;">Our Bakery Products</h2>
-
-  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:20px;">
-
-    <div style="background:white;width:260px;padding:15px;border-radius:15px;box-shadow:0 3px 10px #ccc;">
-      <img src="https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=500" style="width:100%;height:180px;object-fit:cover;border-radius:10px;">
-      <h3>Almond Cookies</h3>
-      <p>Fresh & Crispy Cookies</p>
-      <h3>₹350 / 500g Pack</h3>
-      <input id="cookiesQty" type="number" min="1" value="1" style="width:70px;padding:10px;">
-      <button onclick="placeBakeryOrder('Almond Cookies 500g',350,'cookiesQty')" style="display:block;margin:15px auto;background:#8b4513;color:white;padding:12px 25px;border:0;border-radius:8px;">Order Now</button>
-    </div>
-
-    <div style="background:white;width:260px;padding:15px;border-radius:15px;box-shadow:0 3px 10px #ccc;">
-      <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500" style="width:100%;height:180px;object-fit:cover;border-radius:10px;">
-      <h3>Pastries</h3>
-      <p>Fresh & Delicious Pastries</p>
-      <h3>₹120 / Piece</h3>
-      <input id="pastryQty" type="number" min="1" value="1" style="width:70px;padding:10px;">
-      <button onclick="placeBakeryOrder('Pastries',120,'pastryQty')" style="display:block;margin:15px auto;background:#8b4513;color:white;padding:12px 25px;border:0;border-radius:8px;">Order Now</button>
-    </div>
-
-    <div style="background:white;width:260px;padding:15px;border-radius:15px;box-shadow:0 3px 10px #ccc;">
-      <img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=500" style="width:100%;height:180px;object-fit:cover;border-radius:10px;">
-      <h3>Cup Cakes</h3>
-      <p>Soft & Creamy Cup Cakes</p>
-      <h3>₹100 / Piece</h3>
-      <input id="cupcakeQty" type="number" min="1" value="1" style="width:70px;padding:10px;">
-      <button onclick="placeBakeryOrder('Cup Cakes',100,'cupcakeQty')" style="display:block;margin:15px auto;background:#8b4513;color:white;padding:12px 25px;border:0;border-radius:8px;">Order Now</button>
-    </div>
-
-  </div>
-</section>
-
-<!-- CUSTOMER DETAILS FORM -->
-<section style="background:#fff8f0;padding:30px 15px;text-align:center;">
-  <h2 style="color:#8b4513;">Customer Details 📝</h2>
-  <p>Please fill your details to place your order.</p>
-
-  <div style="max-width:400px;margin:auto;background:white;padding:20px;border-radius:15px;">
-
-    <input id="customerName" type="text"
-    placeholder="Your Full Name" required
-    style="width:90%;padding:12px;margin:8px;">
-
-    <input id="customerPhone" type="tel"
-    placeholder="Your Mobile Number" required
-    style="width:90%;padding:12px;margin:8px;">
-
-    <textarea id="customerAddress"
-    placeholder="Your Complete Delivery Address"
-    required style="width:90%;padding:12px;margin:8px;height:90px;"></textarea>
-
-    <p style="color:#8b4513;font-weight:bold;">
-      Fill details and click Order Now on your product.
-    </p>
-  </div>
-</section>
+<section id="admin"><div class="wrap"><div class="section-head"><div class="eyebrow">Website tools</div><h2>Admin Dashboard</h2><p>Manage the product list saved in this browser.</p></div>
+<div class="admin-panel"><p class="small-note">This is a front-end demo dashboard, not a secure private admin system. Product changes are stored only in this browser and do not automatically update for other visitors.</p>
+<div id="adminLogin"><input id="adminPin" class="field" type="password" placeholder="Enter admin PIN"><button class="button" onclick="adminLogin()">Open Dashboard</button><p class="small-note">Demo PIN: 1234. Change ADMIN_PIN in the page code before publishing. This PIN is not secure authentication.</p></div>
+<div id="adminTools" class="hidden"><h3 class="gold">Add a bakery product</h3><div class="form-grid"><input id="newProductName" placeholder="Product name"><input id="newProductPrice" type="number" min="1" placeholder="Price in rupees"><input id="newProductUnit" placeholder="Unit (e.g. 500g pack)"><input id="newProductImage" placeholder="Image URL (optional)"></div><div class="admin-actions" style="margin-top:12px"><button class="button" onclick="addProduct()">Add Product</button><button class="button secondary" onclick="resetProducts()">Reset Default Products</button><button class="button secondary" onclick="adminLogout()">Close Dashboard</button></div><div id="adminProductList"></div></div></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© Chef Muneeb Recipes</span><span>Made with love ❤️ • Bake • Create • Share</span></div></footer>
 
 <script>
-  
-function placeBakeryOrder(name, price, id) {
-  let qty = Number(document.getElementById(id).value);
-
-  let customer = document.getElementById("customerName").value.trim();
-  let mobile = document.getElementById("customerPhone").value.trim();
-  let address = document.getElementById("customerAddress").value.trim();
-
-  if (!customer || !mobile || !address) {
-    alert("Please fill all customer details!");
-    return;
-  }
-
-  if (!/^[0-9]{10}$/.test(mobile)) {
-    alert("Enter valid 10 digit mobile number!");
-    return;
-  }
-
-  if (!Number.isInteger(qty) || qty < 1) {
-    alert("Enter valid quantity!");
-    return;
-  }
-
-  let total = price * qty;
-
-  let message =
-    "NEW BAKERY ORDER 🎂\n\n" +
-    "Customer Name: " + customer + "\n" +
-    "Mobile: " + mobile + "\n" +
-    "Address: " + address + "\n\n" +
-    "Product: " + name + "\n" +
-    "Quantity: " + qty + "\n" +
-    "Total: Rs. " + total;
-
-  let phone = "919149457850";
-
-  window.open(
-    "https://wa.me/" + phone +
-    "?text=" + encodeURIComponent(message),
-    "_blank"
-  );
+const WHATSAPP_NUMBER = "919149457850";
+const ADMIN_PIN = "1234"; // Change this demo PIN. It is not secure authentication.
+const defaultProducts = [
+ {id:1,name:"Chocolate Cream Cake",description:"Fresh & delicious cake",price:500,unit:"per pound",image:"https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600"},
+ {id:2,name:"Almond Cookies",description:"Fresh & crispy cookies",price:350,unit:"500g pack",image:"https://images.unsplash.com/photo-1499636136210-6f4ee915583e?w=600"},
+ {id:3,name:"Pastries",description:"Fresh & delicious pastries",price:120,unit:"per piece",image:"https://images.unsplash.com/photo-1488477181946-6428a0291777?w=600"},
+ {id:4,name:"Cup Cakes",description:"Soft & creamy cup cakes",price:100,unit:"per piece",image:"https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=600"}
+];
+let products = JSON.parse(localStorage.getItem("muneebProducts") || "null") || defaultProducts;
+let cart = [];
+function saveProducts(){localStorage.setItem("muneebProducts",JSON.stringify(products))}
+function renderProducts(){
+ const grid=document.getElementById("productGrid");
+ grid.innerHTML=products.map(p=>`<article class="product"><img src="${escapeHTML(p.image || 'https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600')}" alt="${escapeHTML(p.name)}"><div class="product-body"><div class="tag">Fresh from our bakery</div><h3>${escapeHTML(p.name)}</h3><p>${escapeHTML(p.description || p.unit || '')}</p><div class="price">₹${Number(p.price)} <small style="font-size:12px;color:#b8b2a5">/ ${escapeHTML(p.unit || 'item')}</small></div><div style="display:flex;gap:8px;align-items:center;margin-top:13px"><input class="qty" id="qty-${p.id}" type="number" min="1" value="1"><button class="button" onclick="addToCart(${p.id})">Add to Cart</button></div></div></article>`).join("");
 }
-
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function addToCart(id){const p=products.find(x=>x.id===id);const q=Math.max(1,parseInt(document.getElementById("qty-"+id).value,10)||1);const item=cart.find(x=>x.id===id);if(item)item.qty+=q;else cart.push({...p,qty:q});renderCart()}
+function renderCart(){const box=document.getElementById("cartItems");if(!cart.length){box.innerHTML='<p class="small-note">Your cart is empty.</p>'}else{box.innerHTML=cart.map(i=>`<div class="cart-row"><span>${escapeHTML(i.name)} × ${i.qty}</span><span>₹${i.price*i.qty} <button class="button secondary" style="padding:4px 8px" onclick="removeFromCart(${i.id})">Remove</button></span></div>`).join("")}document.getElementById("cartTotal").textContent="Total: ₹"+cart.reduce((s,i)=>s+i.price*i.qty,0)}
+function removeFromCart(id){cart=cart.filter(i=>i.id!==id);renderCart()}
+function clearCart(){cart=[];renderCart()}
+function checkoutWhatsApp(){
+ if(!cart.length){alert("Please add a product to your cart first.");return}
+ const name=document.getElementById("customerName").value.trim(),phone=document.getElementById("customerPhone").value.trim(),address=document.getElementById("customerAddress").value.trim();
+ if(!name||!phone||!address){alert("Please fill your name, mobile number and delivery address.");return}
+ if(!/^[0-9]{10}$/.test(phone)){alert("Enter a valid 10-digit mobile number.");return}
+ const total=cart.reduce((s,i)=>s+i.price*i.qty,0);
+ const lines=cart.map(i=>`${i.name} x ${i.qty} = Rs. ${i.price*i.qty}`).join("\n");
+ const message=`NEW BAKERY ORDER 🎂\n\nCustomer: ${name}\nMobile: ${phone}\nAddress: ${address}\n\nORDER:\n${lines}\n\nTotal: Rs. ${total}`;
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
+}
+function addReview(){
+ const name=document.getElementById("reviewName").value.trim(),rating=Number(document.getElementById("reviewRating").value),review=document.getElementById("reviewText").value.trim();
+ if(!name||!review){alert("Please enter your name and review.");return}
+ const all=JSON.parse(localStorage.getItem("muneebReviews")||"[]");all.unshift({name,rating,review,date:new Date().toLocaleDateString()});localStorage.setItem("muneebReviews",JSON.stringify(all));document.getElementById("reviewName").value="";document.getElementById("reviewText").value="";renderReviews();
+}
+function renderReviews(){const all=JSON.parse(localStorage.getItem("muneebReviews")||"[]");document.getElementById("reviewList").innerHTML=all.length?all.map(r=>`<article class="review-card"><div class="stars">${"★".repeat(r.rating)}${"☆".repeat(5-r.rating)}</div><strong>${escapeHTML(r.name)}</strong><p>${escapeHTML(r.review)}</p><small class="small-note">${escapeHTML(r.date)}</small></article>`).join(""):'<p class="small-note" style="text-align:center">No reviews yet. Be the first to share feedback.</p>'}
+function adminLogin(){if(document.getElementById("adminPin").value!==ADMIN_PIN){alert("Incorrect PIN.");return}document.getElementById("adminLogin").classList.add("hidden");document.getElementById("adminTools").classList.remove("hidden");renderAdminProducts()}
+function adminLogout(){document.getElementById("adminLogin").classList.remove("hidden");document.getElementById("adminTools").classList.add("hidden");document.getElementById("adminPin").value=""}
+function addProduct(){const name=document.getElementById("newProductName").value.trim(),price=Number(document.getElementById("newProductPrice").value),unit=document.getElementById("newProductUnit").value.trim(),image=document.getElementById("newProductImage").value.trim();if(!name||!Number.isFinite(price)||price<1){alert("Enter a product name and valid price.");return}products.push({id:Date.now(),name,description:"Fresh from our bakery",price,unit:unit||"item",image:image||"https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=600"});saveProducts();renderProducts();renderAdminProducts();["newProductName","newProductPrice","newProductUnit","newProductImage"].forEach(id=>document.getElementById(id).value="")}
+function deleteProduct(id){products=products.filter(p=>p.id!==id);saveProducts();renderProducts();renderAdminProducts()}
+function resetProducts(){if(!confirm("Reset product list to the original products?"))return;products=defaultProducts.map(p=>({...p}));saveProducts();renderProducts();renderAdminProducts()}
+function renderAdminProducts(){document.getElementById("adminProductList").innerHTML="<h3 class='gold'>Current products</h3>"+products.map(p=>`<div class="cart-row"><span>${escapeHTML(p.name)} — ₹${p.price}</span><button class="button secondary" onclick="deleteProduct(${p.id})">Delete</button></div>`).join("")}
+document.getElementById("recipeSearch").addEventListener("input",filterRecipes);
+document.getElementById("recipeCategory").addEventListener("change",filterRecipes);
+function filterRecipes(){const q=document.getElementById("recipeSearch").value.toLowerCase(),cat=document.getElementById("recipeCategory").value;let visible=0;document.querySelectorAll(".recipe-item").forEach(el=>{const ok=el.dataset.name.includes(q)&&(!cat||el.dataset.category===cat);el.classList.toggle("hidden",!ok);if(ok)visible++});document.getElementById("noRecipes").classList.toggle("hidden",visible>0)}
+renderProducts();renderCart();renderReviews();
 </script>
-
-
-
-
-</body></html>
+</body>
+</html>
